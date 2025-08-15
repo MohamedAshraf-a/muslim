@@ -1,0 +1,44 @@
+.quran-surah-container {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #121212;
+  color: #e0e0e0;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.quran-surah-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.quran-surah-content {
+  direction: rtl;
+  font-size: 22px;
+  line-height: 2;
+  font-family: 'Scheherazade', serif;
+  user-select: text;
+}
+
+.quran-ayah {
+  margin-bottom: 15px;
+}
+
+.quran-ayah sup {
+  margin-left: 10px;
+  color: #888;
+}
+
+.quran-loading,
+.quran-error,
+.quran-placeholder {
+  text-align: center;
+  padding: 40px 0;
+  font-size: 18px;
+  color: #aaa;
+}
+
+.quran-error {
+  color: tomato;
+}

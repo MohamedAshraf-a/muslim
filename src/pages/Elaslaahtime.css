@@ -1,0 +1,64 @@
+
+.prayer-times-container {
+  max-width: 700px;
+  margin: 60px auto;
+  background-color: rgba(20, 20, 30, 0.85); /* شفافية مع تباين */
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  backdrop-filter: blur(5px); /* تأثير ضبابي */
+}
+
+h2 {
+  color: #8bc6ec;
+  font-size: 28px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.date {
+  font-size: 16px;
+  color: #cccccc;
+  margin-bottom: 30px;
+}
+
+.timings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.time-box {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 12px;
+  transition: background 0.3s, transform 0.2s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.time-box:hover {
+  background-color: rgba(138, 43, 226, 0.15); /* لون بنفسجي ناعم عند التحويم */
+  transform: translateY(-2px);
+}
+
+.label {
+  display: block;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #b388eb;
+}
+
+.value {
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.loading,
+.error {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 60px;
+  color: #aaaaaa;
+}
